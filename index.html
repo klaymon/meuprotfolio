@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfólio profissional de desenvolvedor com projetos, habilidades e contato."
+    />
+    <meta name="author" content="Klaymon Araujo" />
+    <meta
+      name="keywords"
+      content="desenvolvedor full stack, portfolio, python, javascript, web developer"
+    />
+    <meta property="og:title" content="Klaymon Araujo | Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="Full Stack developer building scalable and modern digital solutions."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://klaymon.github.io" />
+    <meta property="og:image" content="https://klaymon.github.io/preview.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Klaymon Araujo | Full Stack Developer" />
+    <meta
+      name="twitter:description"
+      content="Full Stack developer building scalable and modern digital solutions."
+    />
+    <title data-i18n="meta.title">Portfólio | Klaymon Araujo</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css"/>
+    <!--
+      Estrutura pronta para Flask:
+      - Se for usar Flask no futuro, mova assets para /static e ajuste os paths.
+      - Em GitHub Pages funciona como está (site estático).
+    -->
+  </head>
+  <body>
+    <div class="scroll-progress"></div>
+    <div class="loader-wrapper" aria-hidden="true">
+      <div class="loader"></div>
+    </div>
+    <div class="ambient-glow" aria-hidden="true"></div>
+    <header class="site-header">
+      <div class="container header-content">
+        <a class="brand" href="#home" aria-label="Ir para início">
+          <span class="brand-dot"></span>
+          <span class="brand-text" data-i18n="brand">Klaymon Araujo</span>
+        </a>
+        <nav class="nav-links" aria-label="Navegação principal">
+          <a href="#projects" data-i18n="nav.projects">Projetos</a>
+          <a href="#about" data-i18n="nav.about">Sobre</a>
+          <a href="#contact" data-i18n="nav.contact">Contato</a>
+        </nav>
+        <div class="header-actions">
+          <button class="toggle-btn" id="langToggle" type="button">
+            PT/EN
+          </button>
+          <button class="toggle-btn" id="themeToggle" type="button">
+            <span data-i18n="buttons.theme">Tema</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    
+    <main id="home">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <p class="eyebrow" data-i18n="hero.eyebrow">
+              Desenvolvedor Full Stack
+            </p>
+            <h1 data-i18n="hero.title">
+              Crio soluções digitais modernas que unem design, performance e estratégia.
+            </h1>
+            <p class="hero-subtitle" data-i18n="hero.subtitle">
+              Transformo ideias em produtos escaláveis, responsivos e otimizados para gerar impacto real.
+            </p>
+            <div class="hero-actions">
+              <a class="primary-btn" href="#projects" data-i18n="hero.cta">
+                Ver projetos
+              </a>
+              <a class="ghost-btn" href="#contact" data-i18n="hero.ctaSecondary">
+                Fale comigo
+              </a>
+            </div>
+            <div class="hero-highlights">
+              <div class="highlight-card">
+                <span class="highlight-title" data-i18n="hero.highlight1.title">
+                  +1 anos
+                </span>
+                <span
+                  class="highlight-text"
+                  data-i18n="hero.highlight1.text"
+                >
+                  Criando produtos digitais
+                </span>
+              </div>
+              <div class="highlight-card">
+                <span class="highlight-title" data-i18n="hero.highlight2.title">
+                  12 projetos
+                </span>
+                <span
+                  class="highlight-text"
+                  data-i18n="hero.highlight2.text"
+                >
+                  Entregues com impacto
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="hero-orbit">
+              <div class="orbit-ring"></div>
+              <div class="orbit-ring"></div>
+              <div class="orbit-ring"></div>
+            </div>
+            <div class="hero-card">
+              <p class="hero-card-title" data-i18n="hero.cardTitle">
+                Stack principal
+              </p>
+              <ul class="hero-stack">
+                <li>HTML/CSS</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+                <li>UI/UX</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-header">
+            <p class="eyebrow" data-i18n="skills.eyebrow">Habilidades</p>
+            <h2 data-i18n="skills.title">Stack Tecnológica</h2>
+            <p data-i18n="skills.subtitle">
+              Tecnologias e ferramentas que utilizo no desenvolvimento de produtos digitais.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <div class="skill-card">
+              <h3 data-i18n="skills.frontend.title">Frontend</h3>
+              <p data-i18n="skills.frontend.text">HTML, CSS, JavaScript, UI/UX</p>
+            </div>
+            <div class="skill-card">
+              <h3 data-i18n="skills.backend.title">Backend</h3>
+              <p data-i18n="skills.backend.text">Python, Flask</p>
+            </div>
+            <div class="skill-card">
+              <h3 data-i18n="skills.tools.title">Ferramentas</h3>
+              <p data-i18n="skills.tools.text">Git, GitHub, Figma</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-header">
+            <p class="eyebrow" data-i18n="projects.eyebrow">Projetos</p>
+            <h2 data-i18n="projects.title">Cases recentes</h2>
+            <p data-i18n="projects.subtitle">
+              Cards interativos com foco em impacto, métricas e tecnologia.
+            </p>
+          </div>
+          <div class="projects-grid">
+            <article class="project-card">
+              <div class="project-tag">UI</div>
+              <h3 data-i18n="projects.card1.title">Plataforma Financeira</h3>
+              <p data-i18n="projects.card1.text">
+                Dashboard minimalista com insights em tempo real e experiência
+                mobile-first.
+              </p>
+              <div class="project-meta">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JS</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/klaymon" target="_blank" rel="noreferrer">Ver Código</a>
+                <a href="https://klaymon.github.io" target="_blank" rel="noreferrer">Ver Projeto</a>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-tag">Web</div>
+              <h3 data-i18n="projects.card2.title">Agência Criativa</h3>
+              <p data-i18n="projects.card2.text">
+                Site institucional com identidade forte, animações suaves e
+                alta performance.
+              </p>
+              <div class="project-meta">
+                <span>UX</span>
+                <span>CSS</span>
+                <span>JS</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/klaymon" target="_blank" rel="noreferrer">Ver Código</a>
+                <a href="https://klaymon.github.io" target="_blank" rel="noreferrer">Ver Projeto</a>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-tag">Produto</div>
+              <h3 data-i18n="projects.card3.title">App de Produtividade</h3>
+              <p data-i18n="projects.card3.text">
+                Interface clean com foco em organização, microinterações e
+                clareza visual.
+              </p>
+              <div class="project-meta">
+                <span>Design</span>
+                <span>HTML</span>
+                <span>CSS</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/klaymon" target="_blank" rel="noreferrer">Ver Código</a>
+                <a href="https://klaymon.github.io" target="_blank" rel="noreferrer">Ver Projeto</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt-section" id="about">
+        <div class="container about-grid">
+          <div>
+            <p class="eyebrow" data-i18n="about.eyebrow">Sobre</p>
+            <h2 data-i18n="about.title">Perfil profissional</h2>
+            <p data-i18n="about.text1">
+              Desenvolvedor Full Stack focado em interfaces modernas,
+              performance otimizada e experiências centradas no usuário.
+              Transformo ideias em soluções digitais funcionais e escaláveis.
+            </p>
+            <p data-i18n="about.text2">
+              Experiência com HTML, CSS, JavaScript e Python,
+              criando aplicações prontas para produção e integração com backend.
+              Código limpo, organização e foco em qualidade fazem parte do meu processo.
+            </p>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-value">100%</span>
+              <span class="stat-label" data-i18n="about.stat1">
+                Layout responsivo
+              </span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-value">24/7</span>
+              <span class="stat-label" data-i18n="about.stat2">
+                Compromisso com qualidade
+              </span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-value">UX</span>
+              <span class="stat-label" data-i18n="about.stat3">
+                Experiências centradas
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container contact-grid">
+          <div>
+            <p class="eyebrow" data-i18n="contact.eyebrow">Contato</p>
+            <h2 data-i18n="contact.title">Vamos conversar</h2>
+            <p data-i18n="contact.text">
+              Aberto a projetos, freelas ou oportunidades remotas. Envie uma
+              mensagem e retorno rapidamente.
+            </p>
+            <div class="contact-info">
+              <a href="mailto:klaymonk@gmail.com">klaymonk@gmail.com</a>
+              <a href="https://www.linkedin.com/in/klaymon-araujo-04091a312/" target="_blank" rel="noreferrer">
+                LinkedIn
+              </a>
+              <a href="https://github.com/klaymon" target="_blank" rel="noreferrer">
+                GitHub
+              </a>
+            </div>
+          </div>
+          <form class="contact-form" method="POST" action="/contact">
+            <label>
+              <span data-i18n="contact.form.name">Nome</span>
+              <input
+                type="text"
+                placeholder="Seu nome"
+                data-i18n-attr="placeholder"
+                data-i18n="contact.form.namePlaceholder"
+              />
+            </label>
+            <label>
+              <span data-i18n="contact.form.email">Email</span>
+              <input
+                type="email"
+                placeholder="Seu email"
+                data-i18n-attr="placeholder"
+                data-i18n="contact.form.emailPlaceholder"
+              />
+            </label>
+            <label>
+              <span data-i18n="contact.form.message">Mensagem</span>
+              <textarea
+                rows="4"
+                placeholder="Conte sobre seu projeto"
+                data-i18n-attr="placeholder"
+                data-i18n="contact.form.messagePlaceholder"
+              ></textarea>
+            </label>
+            <button class="primary-btn" type="submit" data-i18n="contact.form.cta">
+              Enviar mensagem
+            </button>
+          </form>
+        </div>
+      </section>
+      
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <span data-i18n="footer.text">
+          © 2026 Klaymon Araujo. Todos os direitos reservados.
+        </span>
+        <span data-i18n="footer.note">Feito com HTML, CSS e JS.</span>
+      </div>
+    </footer>
+
+<script src="./assets/js/i18n.js" defer></script>
+<script src="./assets/js/theme.js" defer></script>
+<script src="./assets/js/observer.js" defer></script>
+<script src="./assets/js/scroll.js" defer></script>
+<script src="./assets/js/loader.js" defer></script>
+</body>
+</html>
